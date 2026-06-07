@@ -1,0 +1,27 @@
+[submodule "side_quests/modernxmpp"]
+	path = side_quests/modernxmpp
+	url = https://github.com/modernxmpp/modernxmpp
+[submodule "profile/thesis/uvm_read_duplication_paper"]
+	path = work/thesis/uvm_read_duplication_paper
+	url = git@git.cse.iitk.ac.in:prospar/uvm_read_duplication_paper.git
+[submodule "profile/thesis/open-gpu-kernel-modules"]
+	path = work/thesis/open-gpu-kernel-modules
+	url = git@git.cse.iitk.ac.in:prospar/open-gpu-kernel-modules.git
+[submodule "profile/thesis/cuda-oversubscribed-benchmarks"]
+	path = work/thesis/cuda-oversubscribed-benchmarks
+	url = git@git.cse.iitk.ac.in:prospar/cuda-oversubscribed-benchmarks.git
+[submodule "work/thesis/cuda-driver-exploration-paper"]
+	path = work/thesis/cuda-driver-exploration-paper
+	url = git@git.cse.iitk.ac.in:prospar/cuda-driver-exploration-paper.git
+[submodule "docs/footprints/logins"]
+	path = docs/footprints/logins
+	url = ssh://backup_host:/home/pranjal/bored/footprints/logins/
+[submodule "work/thesis/uvm_read_duplication_paper"]
+	path = work/thesis/uvm_read_duplication_paper
+	url = git@git.cse.iitk.ac.in:prospar/uvm_read_duplication_paper.git
+[submodule "work/thesis/open-gpu-kernel-modules"]
+	path = work/thesis/open-gpu-kernel-modules
+	url = git@git.cse.iitk.ac.in:prospar/open-gpu-kernel-modules.git
+[submodule "work/thesis/cuda-oversubscribed-benchmarks"]
+	path = work/thesis/cuda-oversubscribed-benchmarks
+	url = git@git.cse.iitk.ac.in:prospar/cuda-oversubscribed-benchmarks.git

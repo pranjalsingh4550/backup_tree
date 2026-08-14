@@ -13,9 +13,6 @@
 [submodule "work/thesis/cuda-driver-exploration-paper"]
 	path = work/thesis/cuda-driver-exploration-paper
 	url = git@git.cse.iitk.ac.in:prospar/cuda-driver-exploration-paper.git
-[submodule "docs/footprints/logins"]
-	path = docs/footprints/logins
-	url = ssh://backup_host:/home/pranjal/bored/footprints/logins/
 [submodule "work/thesis/uvm_read_duplication_paper"]
 	path = work/thesis/uvm_read_duplication_paper
 	url = git@git.cse.iitk.ac.in:prospar/uvm_read_duplication_paper.git
@@ -25,3 +22,15 @@
 [submodule "work/thesis/cuda-oversubscribed-benchmarks"]
 	path = work/thesis/cuda-oversubscribed-benchmarks
 	url = git@git.cse.iitk.ac.in:prospar/cuda-oversubscribed-benchmarks.git
+[submodule "docs/all_docs"]
+	path = docs/all_docs
+	url = ssh://backup_host:/home/pranjal/Documents/all_docs/
+[submodule "me/diary"]
+	path = me/diary
+	url = ssh://backup_host:/home/pranjal/bored/log
+[submodule "side_quests/Conversations"]
+	path = side_quests/Conversations
+	url = https://codeberg.org/iNPUTmice/Conversations.git
+[submodule "side_quests/prav"]
+	path = side_quests/prav
+	url = https://codeberg.org/prav/prav

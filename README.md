@@ -19,10 +19,18 @@ You can stop reading here, the rest is a bunch of technicalities, for myself.
 
 ## The Manual Stuff
 
+`backup_host` - set to the source IP in `/etc/hosts`.   
+Reminder to self: you can `git clone` from a `file:///home/*` URL or
+`ssh:///---`.
+
 ### The List
 
 ```sh
 cd work/thesis/open-gpu-kernel-modules/ && git fetch origin main ariadne suv prospar_550
+git switch ariadne
+git switch suv
+git switch prospar_550
+
 git branch -a
 cd -
 sleep 3
